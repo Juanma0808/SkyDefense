@@ -1,0 +1,11 @@
+Trabajo Practico Obligatorio - Paradigma Orientado a Objetos
+Sky Defense
+
+Numero de Grupo: 8
+Fase: C (Codigo del Juego funcionando con Controlador y Test)
+
+Integrantes:
+- [Juan Martin Nofal 1156759]
+- [Lucas Nicolas Garcia 1194034]
+- [Santiago Ignacio Larre 1158242]
+- [Tomas Andrada 1139101]
